@@ -1,4 +1,4 @@
-Petsy is like Etsy but instead of selling stuff you make, you sell time with virtual/imaginary pets you have created. When you've spent enough time you can adopt.
+Petsy is like Etsy but instead of selling stuff you've created, you put virtual pets up for adoption/adopt virtual pets and PET them.
 
 
 1. Hosting on Heroku - 1/2 day
