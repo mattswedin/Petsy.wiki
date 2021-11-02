@@ -2,26 +2,26 @@
 
 * `/`
     * Splash
-* `/login`
+* `/login` (auth)
     * SessionForm
-* `/signup`
+* `/signup` (auth)
     * SessionForm
 * `/feed`
     * PetIndex
     * PetIndexItem
-* `/users/:userId`
+* `/users/:userId` (protected)
     * ProfileComponent
     * PetIndex
     * PetIndexItem
     * ReviewIndex
     * ReviewIndexItem
-* `/pet/new`
+* `/pets/new` (protected)
     * PetForm
-* `/review/new`
+* `/pets/:petsId`
+    * PetsShow
+* `/pets/:petId/edit` (protected)
+    * PetForm
+* `/reviews/new` (protected)
     * ReviewForm
 * `/reviews/:reviewId`
     * ReviewShow
-* `/pets/:petsId`
-    * PetsShow
-* `/pets/:petId/edit`
-    * PetForm
