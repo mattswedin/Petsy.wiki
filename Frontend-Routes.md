@@ -15,6 +15,8 @@
     * PetIndexItem
     * ReviewIndex
     * ReviewIndexItem
+* `/users/pets`(nested)
+    * UserPets
 * `/pets/new` (protected)
     * PetForm
 * `/pets/:petsId`
@@ -25,3 +27,5 @@
     * ReviewForm
 * `/reviews/:reviewId`
     * ReviewShow
+* `/user/reviews` (protected)
+    * UserReviews
