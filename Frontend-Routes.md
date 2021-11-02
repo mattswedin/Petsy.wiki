@@ -1,27 +1,27 @@
 # Frontend Routes
 
-* /
+* `/`
     * Splash
-* /login
+* `/login`
     * SessionForm
-* /signup
+* `/signup`
     * SessionForm
-* /feed
+* `/feed`
     * PetIndex
     * PetIndexItem
-* /users/:userId
+* `/users/:userId`
     * ProfileComponent
     * PetIndex
     * PetIndexItem
     * ReviewIndex
     * ReviewIndexItem
-* /pet/new
+* `/pet/new`
     * PetForm
-* /review/new
+* `/review/new`
     * ReviewForm
-* /reviews/:reviewId
+* `/reviews/:reviewId`
     * ReviewShow
-* /pets/:petsId
+* `/pets/:petsId`
     * PetsShow
-* /pets/:petId/edit
+* `/pets/:petId/edit`
     * PetForm
