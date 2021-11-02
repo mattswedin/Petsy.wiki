@@ -17,13 +17,13 @@
         id: 1,
         title: "OMG I love Charlie!",
         body: "I am so happy to have Charlie in my life now.",
-        author_id: 1,
+        authorId: 1,
     },
     pet: {
         1: {
            id: 1, 
            name: "Charlie",
-           owner_id: 1
+           ownerId: 1
            color: "Redish Gold",
            class: "Mammal",
            species: "Dog",
