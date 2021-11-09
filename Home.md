@@ -8,4 +8,4 @@ Welcome to the Petsy wiki!
 - [Frontend Routes](https://github.com/mattswedin/Petsy2/wiki/Frontend-Routes)
 - [Backend routes](https://github.com/mattswedin/Petsy2/wiki/Backend-routes)
 
--[Petsy Live Site] (https://petsy2.herokuapp.com/#/)
+- [Petsy Live Site] (https://petsy2.herokuapp.com/#/)
