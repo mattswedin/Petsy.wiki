@@ -25,8 +25,8 @@
            name: "Charlie",
            ownerId: 1
            color: "Redish Gold",
-           class: "Mammal",
-           species: "Dog",
+           kind: "Dog",
+           size: "Medium",
             }
         }
       },
