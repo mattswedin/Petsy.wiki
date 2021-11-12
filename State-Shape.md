@@ -1,4 +1,15 @@
    ```{
+      ui: {
+           loading: true/false,
+           modal: true/false
+           },
+      errors: {
+           login: ["Incorrect username/password combination"],
+           petForm: ["Pet name cannot be blank"],
+           reviewForm: ["Body cannot be blank"],
+           },
+      session: { currentUserId: 1 }
+           }
       entities: {
         users: {
           1: {
@@ -28,14 +39,4 @@
             size: "Medium",
             }
             },
-        ui: {
-           loading: true/false,
-           modal: true/false
-           },
-        errors: {
-           login: ["Incorrect username/password combination"],
-           petForm: ["Pet name cannot be blank"],
-           reviewForm: ["Body cannot be blank"],
-           },
-        session: { currentUserId: 1 }
-           }
+        
